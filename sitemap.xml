@@ -53,12 +53,6 @@
   </url>
 
   <url>
-    <loc
-      >https://gavinray97.github.io/blog/designing-a-programming-language-for-the-next-100-years</loc
-    >
-  </url>
-
-  <url>
     <loc>https://gavinray97.github.io/blog/io-uring-fixed-bufferpool-zig</loc>
   </url>
 
@@ -68,6 +62,12 @@
 
   <url>
     <loc>https://gavinray97.github.io/blog/memfd-create-noexec</loc>
+  </url>
+
+  <url>
+    <loc
+      >https://gavinray97.github.io/blog/optimize-languages-for-verifying-code-not-writing-it</loc
+    >
   </url>
 
   <url>
@@ -99,11 +99,11 @@
   </url>
 
   <url>
-    <loc>https://gavinray97.github.io/tags/c</loc>
+    <loc>https://gavinray97.github.io/tags/ai</loc>
   </url>
 
   <url>
-    <loc>https://gavinray97.github.io/tags/ai</loc>
+    <loc>https://gavinray97.github.io/tags/c</loc>
   </url>
 
   <url>
