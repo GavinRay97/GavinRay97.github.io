@@ -1,10 +1,10 @@
 ---
-title: 'Designing a Programming Language for the Next 100 Years'
+title: 'Optimize Programming Languages for Verifying Code, Not Writing It'
 date: '2026-12-02'
 tags: ['programming', 'llms', 'ai', 'opinion']
 draft: false
 summary: 'If writing code is now the cheap part and establishing its correctness is the expensive part, many language design tradeoffs no longer make sense. A sketch of the "ideal" language when humans are no longer the primary authors of code.'
-images: ['/static/images/pl-design-next-100-years-opengraph.png']
+images: ['/static/images/verify-not-write-opengraph.png']
 ---
 
 It seems increasingly unlikely that humans will be the primary authors of code for the rest of this century.

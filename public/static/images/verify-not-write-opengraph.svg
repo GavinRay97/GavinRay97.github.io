@@ -27,9 +27,9 @@
       <stop offset="100%" stop-color="#0F172A" stop-opacity="0.65"/>
     </linearGradient>
 
-    <linearGradient id="timeline-grad" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="timeline-grad" x1="64" y1="0" x2="424" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FB923C"/>
-      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
     </linearGradient>
 
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
@@ -56,30 +56,29 @@
     <text x="32" y="22" font-size="13" font-weight="700" fill="#FB923C" letter-spacing="1.2">LANGUAGE DESIGN</text>
 
     <!-- Title -->
-    <text x="0" y="95" font-size="42" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Designing a Programming</text>
-    <text x="0" y="152" font-size="42" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Language for the</text>
-    <text x="0" y="209" font-size="42" font-weight="800" fill="url(#title-grad)" letter-spacing="-0.5">Next 100 Years</text>
+    <text x="0" y="95" font-size="42" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Optimize Programming</text>
+    <text x="0" y="150" font-size="42" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Languages for</text>
+    <text x="0" y="205" font-size="42" font-weight="800" fill="url(#title-grad)" letter-spacing="-0.5">Verifying Code,</text>
+    <text x="0" y="260" font-size="42" font-weight="800" fill="#64748B" letter-spacing="-0.5">Not Writing It</text>
 
-    <!-- Timeline divider: 2026 → 2126 -->
-    <g transform="translate(0, 245)">
-      <line x1="0" y1="8" x2="480" y2="8" stroke="url(#timeline-grad)" stroke-width="2"/>
-      <circle cx="0" cy="8" r="5" fill="#FB923C"/>
-      <circle cx="120" cy="8" r="3" fill="#F472B6" fill-opacity="0.8"/>
-      <circle cx="240" cy="8" r="3" fill="#C084FC" fill-opacity="0.6"/>
-      <circle cx="360" cy="8" r="3" fill="#2DD4BF" fill-opacity="0.5"/>
-      <circle cx="480" cy="8" r="5" fill="none" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1.5"/>
-      <text x="0" y="34" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#64748B">2026</text>
-      <text x="480" y="34" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" fill="#64748B">2126</text>
+    <!-- Cost comparison: writing vs verifying -->
+    <g transform="translate(0, 292)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12">
+      <text x="0" y="12" fill="#64748B">write</text>
+      <rect x="64" y="2" width="400" height="12" rx="6" fill="#1E293B"/>
+      <rect x="64" y="2" width="36" height="12" rx="6" fill="#64748B"/>
+      <text x="0" y="38" fill="#94A3B8">verify</text>
+      <rect x="64" y="28" width="400" height="12" rx="6" fill="#1E293B"/>
+      <rect x="64" y="28" width="360" height="12" rx="6" fill="url(#timeline-grad)"/>
     </g>
 
     <!-- Subtitle -->
-    <text x="0" y="325" font-size="20" font-weight="400" fill="#94A3B8">
-      <tspan x="0" dy="0">When writing code is cheap and proving it correct</tspan>
-      <tspan x="0" dy="28">is expensive, the language design tradeoffs change.</tspan>
+    <text x="0" y="370" font-size="20" font-weight="400" fill="#94A3B8">
+      <tspan x="0" dy="0">Writing the implementation is now the cheap part.</tspan>
+      <tspan x="0" dy="28">Proving it correct is the expensive part.</tspan>
     </text>
 
     <!-- Chips -->
-    <g transform="translate(0, 420)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" font-weight="600">
+    <g transform="translate(0, 440)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" font-weight="600">
       <rect x="0" y="0" width="62" height="28" rx="6" fill="#1E293B"/>
       <text x="12" y="18" fill="#FB923C">spec</text>
 
@@ -104,7 +103,7 @@
     <circle cx="28" cy="28" r="6" fill="#EF4444" fill-opacity="0.8"/>
     <circle cx="48" cy="28" r="6" fill="#F59E0B" fill-opacity="0.8"/>
     <circle cx="68" cy="28" r="6" fill="#10B981" fill-opacity="0.8"/>
-    <text x="432" y="32" text-anchor="end" font-family="monospace" font-size="12" fill="#64748B">next100.rs</text>
+    <text x="432" y="32" text-anchor="end" font-family="monospace" font-size="12" fill="#64748B">verify.rs</text>
     <line x1="0" y1="52" x2="460" y2="52" stroke="#1E293B" stroke-width="1"/>
 
     <g transform="translate(28, 86)" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" xml:space="preserve">
