@@ -1,0 +1,24 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>Gavin Ray Blog</title>
+      <link>https://gavinray97.github.io/blog</link>
+      <description></description>
+      <language>en-us</language>
+      <managingEditor>ray.gavin97@gmail.com (Gavin Ray)</managingEditor>
+      <webMaster>ray.gavin97@gmail.com (Gavin Ray)</webMaster>
+      <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://gavinray97.github.io/tags/formal-verification/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</guid>
+    <title>Lean is cool, but have you heard of Dafny?</title>
+    <link>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</link>
+    <description>Lean gets the headlines for AI math. But if what you want is &quot;make sure the code the agent wrote does what it says on the tin&quot;, Dafny has been doing that for over a decade, and LLMs are much better at it.</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <author>ray.gavin97@gmail.com (Gavin Ray)</author>
+    <category>programming</category><category>llms</category><category>ai</category><category>formal-verification</category>
+  </item>
+
+    </channel>
+  </rss>
