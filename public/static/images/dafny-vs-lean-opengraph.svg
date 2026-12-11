@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#070A10"/>
+    </linearGradient>
+
+    <radialGradient id="emerald-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 150) scale(430)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sky-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 500) scale(460)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="dafny-grad" x1="190" y1="0" x2="365" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <linearGradient id="bar-dafny" x1="64" y1="0" x2="359" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="60%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <linearGradient id="card-grad" x1="0" y1="0" x2="512" y2="502" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+
+    <filter id="shadow" x="-30" y="-20" width="580" height="570" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="25" stdDeviation="25" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg-grad)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="200" cy="150" r="430" fill="url(#emerald-glow)"/>
+  <circle cx="1010" cy="500" r="460" fill="url(#sky-glow)"/>
+
+  <!-- LEFT COLUMN (y=64 to y=566, matching card top/bottom exactly) -->
+  <g transform="translate(68, 64)" font-family="'Ubuntu Sans', 'Liberation Sans', 'DejaVu Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+
+    <!-- Category Badge -->
+    <rect width="218" height="34" rx="17" fill="#34D399" fill-opacity="0.1" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4" fill="#34D399"/>
+    <text x="32" y="21.5" font-size="12.5" font-weight="700" fill="#34D399" letter-spacing="1.2">FORMAL VERIFICATION</text>
+
+    <!-- Headline -->
+    <text x="0" y="96" font-size="46" font-weight="800" fill="#94A3B8" letter-spacing="-0.8">Lean is cool,</text>
+    <text x="0" y="152" font-size="46" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">but have you</text>
+    <text x="0" y="208" font-size="46" font-weight="800" letter-spacing="-0.8"><tspan fill="#F8FAFC">heard of </tspan><tspan fill="url(#dafny-grad)">Dafny?</tspan></text>
+
+    <!-- Vericoding Benchmark Comparison Bars (aligned right to x=466) -->
+    <g transform="translate(0, 250)" font-family="'Ubuntu Sans Mono', 'DejaVu Sans Mono', 'JetBrains Mono', monospace">
+      <text x="0" y="10" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.9">LLM VERIFICATION PASS RATE (12K+ SPECS)</text>
+
+      <!-- Dafny 82% -->
+      <text x="0" y="38" font-size="13" font-weight="700" fill="#F8FAFC">Dafny</text>
+      <rect x="64" y="27" width="356" height="14" rx="7" fill="#1E293B"/>
+      <rect x="64" y="27" width="292" height="14" rx="7" fill="url(#bar-dafny)"/>
+      <text x="466" y="38" text-anchor="end" font-size="13" font-weight="700" fill="#34D399">82%</text>
+
+      <!-- Verus 44% -->
+      <text x="0" y="66" font-size="13" font-weight="500" fill="#94A3B8">Verus</text>
+      <rect x="64" y="55" width="356" height="14" rx="7" fill="#1E293B"/>
+      <rect x="64" y="55" width="157" height="14" rx="7" fill="#64748B" fill-opacity="0.85"/>
+      <text x="466" y="66" text-anchor="end" font-size="13" font-weight="600" fill="#94A3B8">44%</text>
+
+      <!-- Lean 27% -->
+      <text x="0" y="94" font-size="13" font-weight="500" fill="#64748B">Lean</text>
+      <rect x="64" y="83" width="356" height="14" rx="7" fill="#1E293B"/>
+      <rect x="64" y="83" width="96" height="14" rx="7" fill="#475569" fill-opacity="0.85"/>
+      <text x="466" y="94" text-anchor="end" font-size="13" font-weight="600" fill="#64748B">27%</text>
+    </g>
+
+    <!-- Subtitle -->
+    <text x="0" y="398" font-size="19.5" font-weight="400" fill="#94A3B8">
+      <tspan x="0" dy="0">Lean gets the headlines for AI math.</tspan>
+      <tspan x="0" dy="28">Dafny proves the code your agent ships.</tspan>
+    </text>
+
+    <!-- Chips (y=474..502 -> canvas y=538..566, aligned with right card bottom) -->
+    <g transform="translate(0, 474)" font-family="'Ubuntu Sans Mono', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="84" height="28" rx="6" fill="#1E293B"/>
+      <text x="42" y="18" text-anchor="middle" fill="#34D399">requires</text>
+
+      <rect x="94" y="0" width="76" height="28" rx="6" fill="#1E293B"/>
+      <text x="132" y="18" text-anchor="middle" fill="#38BDF8">ensures</text>
+
+      <rect x="180" y="0" width="90" height="28" rx="6" fill="#1E293B"/>
+      <text x="225" y="18" text-anchor="middle" fill="#C084FC">invariant</text>
+
+      <rect x="280" y="0" width="70" height="28" rx="6" fill="#1E293B"/>
+      <text x="315" y="18" text-anchor="middle" fill="#FBBF24">Z3 SMT</text>
+
+      <rect x="360" y="0" width="106" height="28" rx="6" fill="#1E293B"/>
+      <text x="413" y="18" text-anchor="middle" fill="#F472B6">dafny audit</text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: Dafny Code Card (y=64 to y=566) -->
+  <g transform="translate(620, 64)" filter="url(#shadow)">
+    <rect width="512" height="502" rx="16" fill="url(#card-grad)" stroke="#334155" stroke-width="1"/>
+
+    <!-- Window chrome -->
+    <circle cx="26" cy="24" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
+    <circle cx="45" cy="24" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="64" cy="24" r="5.5" fill="#10B981" fill-opacity="0.85"/>
+    <text x="486" y="28" text-anchor="end" font-family="'Ubuntu Sans Mono', 'DejaVu Sans Mono', monospace" font-size="12" fill="#64748B">lb.dfy</text>
+    <line x1="0" y1="46" x2="512" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Spec Highlight Band (symmetrically frames lines at y=114..174) -->
+    <rect x="14" y="99" width="484" height="86" rx="6" fill="#38BDF8" fill-opacity="0.06"/>
+    <rect x="14" y="99" width="3" height="86" rx="1.5" fill="#38BDF8" fill-opacity="0.65"/>
+    <text x="486" y="114" text-anchor="end" font-family="'Ubuntu Sans Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="700" fill="#38BDF8" fill-opacity="0.6" letter-spacing="1">SPEC</text>
+
+    <!-- Loop Invariant Highlight Band (symmetrically frames lines at y=258..298) -->
+    <rect x="14" y="243" width="484" height="66" rx="6" fill="#C084FC" fill-opacity="0.06"/>
+    <rect x="14" y="243" width="3" height="66" rx="1.5" fill="#C084FC" fill-opacity="0.65"/>
+    <text x="486" y="258" text-anchor="end" font-family="'Ubuntu Sans Mono', 'DejaVu Sans Mono', monospace" font-size="10" font-weight="700" fill="#C084FC" fill-opacity="0.6" letter-spacing="1">INVARIANT</text>
+
+    <!-- Dafny Code -->
+    <g transform="translate(26, 72)" font-family="'Ubuntu Sans Mono', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" font-size="12.5" xml:space="preserve">
+      <text x="0" y="0"><tspan fill="#F43F5E" font-weight="600">method</tspan> <tspan fill="#60A5FA" font-weight="600">LowerBound</tspan><tspan fill="#94A3B8">(a: </tspan><tspan fill="#FBBF24">array&lt;int&gt;</tspan><tspan fill="#94A3B8">, key: </tspan><tspan fill="#FBBF24">int</tspan><tspan fill="#94A3B8">)</tspan></text>
+      <text x="14" y="20"><tspan fill="#F43F5E" font-weight="600">returns</tspan> <tspan fill="#94A3B8">(idx: </tspan><tspan fill="#FBBF24">int</tspan><tspan fill="#94A3B8">)</tspan></text>
+
+      <!-- Contracts (canvas y=114, 134, 154, 174) -->
+      <text x="14" y="42"><tspan fill="#34D399" font-weight="700">requires</tspan> <tspan fill="#F8FAFC">Sorted(a[..])</tspan></text>
+      <text x="14" y="62"><tspan fill="#38BDF8" font-weight="700">ensures</tspan>  <tspan fill="#F8FAFC">0 &lt;= idx &lt;= a.Length</tspan></text>
+      <text x="14" y="82"><tspan fill="#38BDF8" font-weight="700">ensures</tspan>  <tspan fill="#E2E8F0">forall i :: 0 &lt;= i &lt; idx ==&gt; a[i] &lt; key</tspan></text>
+      <text x="14" y="102"><tspan fill="#38BDF8" font-weight="700">ensures</tspan>  <tspan fill="#E2E8F0">forall i :: idx &lt;= i &lt; a.Length ==&gt; a[i] &gt;= key</tspan></text>
+
+      <!-- Body -->
+      <text x="0" y="126"><tspan fill="#94A3B8">{</tspan></text>
+      <text x="14" y="146"><tspan fill="#F43F5E">var</tspan> <tspan fill="#F8FAFC">lo, hi := </tspan><tspan fill="#FBBF24">0</tspan><tspan fill="#F8FAFC">, a.Length;</tspan></text>
+      <text x="14" y="166"><tspan fill="#F43F5E">while</tspan> <tspan fill="#F8FAFC">lo &lt; hi</tspan></text>
+
+      <!-- Invariants (canvas y=258, 278, 298) -->
+      <text x="28" y="186"><tspan fill="#C084FC" font-weight="700">invariant</tspan> <tspan fill="#F8FAFC">0 &lt;= lo &lt;= hi &lt;= a.Length</tspan></text>
+      <text x="28" y="206"><tspan fill="#C084FC" font-weight="700">invariant</tspan> <tspan fill="#E2E8F0">forall i :: 0 &lt;= i &lt; lo ==&gt; a[i] &lt; key</tspan></text>
+      <text x="28" y="226"><tspan fill="#C084FC" font-weight="700">invariant</tspan> <tspan fill="#E2E8F0">forall i :: hi &lt;= i &lt; a.Length ==&gt; a[i] &gt;= key</tspan></text>
+
+      <!-- Loop body -->
+      <text x="14" y="250"><tspan fill="#94A3B8">{</tspan></text>
+      <text x="28" y="270"><tspan fill="#F43F5E">var</tspan> <tspan fill="#F8FAFC">mid := lo + (hi - lo) / </tspan><tspan fill="#FBBF24">2</tspan><tspan fill="#F8FAFC">;</tspan></text>
+      <text x="28" y="290"><tspan fill="#F43F5E">if</tspan> <tspan fill="#F8FAFC">a[mid] &lt; key { lo := mid + </tspan><tspan fill="#FBBF24">1</tspan><tspan fill="#F8FAFC">; }</tspan></text>
+      <text x="28" y="310"><tspan fill="#F43F5E">else</tspan> <tspan fill="#F8FAFC">{ hi := mid; }</tspan></text>
+      <text x="14" y="330"><tspan fill="#94A3B8">}</tspan></text>
+      <text x="14" y="350"><tspan fill="#F8FAFC">idx := lo;</tspan></text>
+      <text x="0" y="370"><tspan fill="#94A3B8">}</tspan></text>
+    </g>
+
+    <!-- Bottom Verifier Status Bar -->
+    <line x1="0" y1="452" x2="512" y2="452" stroke="#1E293B" stroke-width="1"/>
+    <text x="24" y="481" font-family="'Ubuntu Sans Mono', 'DejaVu Sans Mono', monospace" font-size="12" fill="#64748B">$ dafny verify lb.dfy</text>
+
+    <g transform="translate(286, 461)">
+      <rect width="202" height="32" rx="8" fill="#065F46" fill-opacity="0.45" stroke="#059669" stroke-width="1"/>
+      <path d="M14 16 L19 21 L28 11" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="36" y="20.5" font-family="'Ubuntu Sans', 'Liberation Sans', -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="0.5">3 VERIFIED, 0 ERRORS</text>
+    </g>
+  </g>
+</svg>
