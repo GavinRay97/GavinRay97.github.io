@@ -1,0 +1,24 @@
+
+  <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+      <title>Gavin Ray Blog</title>
+      <link>https://gavinray97.github.io/blog</link>
+      <description></description>
+      <language>en-us</language>
+      <managingEditor>ray.gavin97@gmail.com (Gavin Ray)</managingEditor>
+      <webMaster>ray.gavin97@gmail.com (Gavin Ray)</webMaster>
+      <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+      <atom:link href="https://gavinray97.github.io/tags/aeneas/feed.xml" rel="self" type="application/rss+xml"/>
+      
+  <item>
+    <guid>https://gavinray97.github.io/blog/bringing-anthropics-rattle-proof-checker-rust</guid>
+    <title>Bringing Anthropic&#39;s Rattle proof checker to Rust</title>
+    <link>https://gavinray97.github.io/blog/bringing-anthropics-rattle-proof-checker-rust</link>
+    <description>cargo-antt brings Anthropic&#39;s Rattle proof checker (AnTT) to safe Rust via Charon and Aeneas (with a new AnTT-free Pure IR JSON export) — Rust-native contracts, linear obligations, and kernel-checked proofs with 0 holes.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <author>ray.gavin97@gmail.com (Gavin Ray)</author>
+    <category>rust</category><category>formal-verification</category><category>aeneas</category><category>rattle</category><category>antt</category><category>dependent-types</category>
+  </item>
+
+    </channel>
+  </rss>
